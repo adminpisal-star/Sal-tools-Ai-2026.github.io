@@ -1,0 +1,6 @@
+{
+  "name": " Tools - (  កាម៉ងខ្ញុំ Studio Pro -  អេតមីន - សាល ) ",
+  "description": "CEO by អេតមីន - សាល  ,  \"គោលបំណងដែលខ្ញុំបង្កើត App នេះឡើង គឺដើម្បីជួយ សម្រួលការលំបាក របស់បងប្អូនទាំងអស់គ្នា។ មាន Tool នេះតែមួយនៅក្នុងដៃ គឺប្រៀបដូចជាមាន អ្នកជំនាញកំពូល ចាំជួយបងៗអញ្ចឹង!\"",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
